@@ -4,7 +4,7 @@
 
 In this page I want you guys to know many things before going any further .
 
-This project is an enhanced application on this [tutorial](https://www.youtube.com/playlist?list=PLGO8ntvxgiZPZBHUGED6ItUujXylNGpMH) (in Arabic).
+This project is an enhanced application based on this [tutorial](https://www.youtube.com/playlist?list=PLGO8ntvxgiZPZBHUGED6ItUujXylNGpMH) (in Arabic).
 ## That tutorial will teach you the following:
 - Build Fully Object Oriented Website From Scratch
 - Practical Learning Design Patterns like :
