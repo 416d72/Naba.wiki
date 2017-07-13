@@ -7,4 +7,4 @@
 
 - Good text editor or IDE (I'd strongly suggest [Netbeans-PHP](https://netbeans.org/downloads/index.html)).
 
-- Focus, spare time and dozens cups of coffee :)
+- Focus, spare time and dozens cups of coffee 😂
