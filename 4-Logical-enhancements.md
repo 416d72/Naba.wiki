@@ -10,7 +10,7 @@
 - When uploading a new image for any purpose (post, user,ad ,.. etc) , The old image should be deleted first before uploading the new one (except default avatar images as they are not being deleted).
 
 **3. Forms:**
-- Converted from modal form to classic static form in Posts and ads sections, The reason is to implement a basic text editor, and date picker.
+- Converted from modal form to classic static form in Posts and ads sections, The reason is to implement a basic text editor, and date picker in easy way.
 
 **4. Posts routes**
 - Remade posts route from `/post/title/id` to this `/post/id`. Because any user could just change post's ID in address bar, that would result in displaying the new post based on its ID, but the old title would remain the same.
