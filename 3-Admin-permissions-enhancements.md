@@ -8,20 +8,21 @@ When I was about to finish that tutorial, I realised that the permissions system
 
 **That was a disaster**, So I started to make it more sensible, but because the lack of spare time, I made it a small improvement.
 
-Super admin can do the following:
+**Super admin can do the following:**
 - Editing Users groups permissions (Cannot delete Admins nor Users groups).
 - Add a new users group and edit or delete them.
 - Change his own private data (without status or user-group).
 - Change other users' status and user-group only (Can't change their private data).
 - Deleting any other user.
+
 Of course, that should be put in mind when creating the database tables and the beginning of script , but like I wrote above, I didn't have enough time to recreate everything , You may take that in consideration and if you reached a solution , please do a `pull request` and I'll accept it if it was neat.
 
-Normal admins can do the following:
+**Normal admins can do the following:**
 - Change his own private data (without status or user-group).
 - Change normal users' status (Can't change their private data)  except admins.
 - Deleting other users except admins.
 
-Any admin can: 
+**Any admin can:**
 - add/edit/delete posts, categories and ads.
 - delete comments.
 - Edit normal users status and delete them.
