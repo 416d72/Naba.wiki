@@ -1,5 +1,5 @@
 ### There were some logical problems But I've fixed them like below:
-**1. Managing content:**
+**1. Sequences:**
 - When Admin deletes a category, It should automatically deletes its related posts.
 - When Admin deletes a post, It should automatically deletes its related comments.
 - When disabling a category, It's related posts shouldn't be displayed in front end.
