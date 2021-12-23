@@ -30,8 +30,5 @@ Of course, that should be put in mind when creating the database tables and the 
 
 Normal users can only comment on articles 😆
 ***
-Currently, the super admin's credentials are:
-- Email : `akkk33@protonmail.com`
-- Password: `123`
 
 If you got an error , create a test.php file and `echo password_hash(123,1);` then copy the output to database manually.
