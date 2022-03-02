@@ -32,5 +32,3 @@ This project is an enhanced application based on this [tutorial](https://www.you
 - Report bugs in [issues page](https://github.com/akkk33/AE-AdvBlog/issues).
 
 ***
-
-### Let's get our hands dirty :)
